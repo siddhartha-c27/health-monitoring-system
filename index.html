@@ -34,7 +34,7 @@ function App(){
       <div className={`p-3 rounded-lg text-center font-bold mb-4 ${alert.includes("CRITICAL")?"bg-red-500":"bg-green-500"}`}>{alert}</div>
       <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
         <div className="bg-slate-800 p-5 rounded-xl"><h3>❤️ Heart Rate</h3><div className="text-3xl font-bold text-cyan-400">{hr} bpm</div><p className="text-xs text-slate-400">MAX30100</p></div>
-        <div className="bg-slate-800 p-5 rounded-xl"><h3>SpO2</h3><div className="text-3xl font-bold text-cyan-400">{spo2} %</div><p className="text-xs text-slate-400">Live</p></div>
+<h3 className="flex items-center gap-2"><svg className="w-5 h-5 text-cyan-400 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><circle cx="11" cy="12" r="7"/><text x="11" y="15" textAnchor="middle" fontSize="8" fill="currentColor" stroke="none" fontWeight="bold">O₂</text><circle cx="19" cy="5" r="2"/></svg> SpO2</h3>
         <div className="bg-slate-800 p-5 rounded-xl"><h3>🌡️ Temp</h3><div className="text-3xl font-bold text-cyan-400">{temp} F</div><p className="text-xs text-slate-400">LM35</p></div>
         <div className="bg-slate-800 p-5 rounded-xl"><h3>🩸 BP</h3><div className="text-3xl font-bold text-cyan-400">120/80</div><p className="text-xs text-slate-400">Estimated</p></div>
       </div>
